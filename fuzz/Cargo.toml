@@ -29,7 +29,7 @@ default-features = false
 features = ["atty", "humantime", "termcolor"]
 
 # Prevent this from interfering with workspaces
-[workspace]
+#[workspace]
 members = ["."]
 
 # NOTE: If you add a new fuzzer below, please make sure to add it to the

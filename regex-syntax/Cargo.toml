@@ -7,9 +7,9 @@ homepage = "https://github.com/rust-lang/regex/tree/master/regex-syntax"
 repository = "https://github.com/rust-lang/regex"
 documentation = "https://docs.rs/regex-syntax"
 description = "A regular expression parser."
-workspace = ".."
+#workspace = ".."
 edition = "2021"
-rust-version = "1.65"
+# rust-version = "1.65"
 
 # Features are documented in the "Crate features" section of the crate docs:
 # https://docs.rs/regex-syntax/*/#crate-features
