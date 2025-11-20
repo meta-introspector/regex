@@ -247,23 +247,23 @@ rustdoc-args = ["--cfg", "docsrs_regex"]
 [lints.rust]
 unexpected_cfgs = { level = "allow", check-cfg = ['cfg(docsrs_regex)'] }
 
-[profile.release]
-debug = true
+# [profile.release]
+# debug = true
 
-[profile.bench]
-debug = true
+# [profile.bench]
+# debug = true
 
-[profile.dev]
-# Running tests takes too long in debug mode, so we forcefully always build
-# with optimizations. Unfortunate, but, ¯\_(ツ)_/¯.
-#
-# It's counter-intuitive that this needs to be set on dev *and* test, but
-# it's because the tests that take a long time to run are run as integration
-# tests in a separate crate. The test.opt-level setting won't apply there, so
-# we need to set the opt-level across the entire build.
-opt-level = 3
-debug = true
+# [profile.dev]
+# # Running tests takes too long in debug mode, so we forcefully always build
+# # with optimizations. Unfortunate, but, ¯\_(ツ)_/¯.
+# #
+# # It's counter-intuitive that this needs to be set on dev *and* test, but
+# # it's because the tests that take a long time to run are run as integration
+# # tests in a separate crate. The test.opt-level setting won't apply there, so
+# # we need to set the opt-level across the entire build.
+# opt-level = 3
+# debug = true
 
-[profile.test]
-opt-level = 3
-debug = true
+# [profile.test]
+# opt-level = 3
+# debug = true
